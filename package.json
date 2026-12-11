@@ -32,7 +32,7 @@
     "concurrently": "^10.0.0",
     "gh-pages": "^6.1.1",
     "jsdom": "^31.0.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.95.0",
     "oxlint-tsgolint": "^7.0.2008",
     "stylelint": "^18.0.0",
