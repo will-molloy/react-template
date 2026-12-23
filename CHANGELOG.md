@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.13 (2026-12-23)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### 👷 CI
+* ci: list only PRs in the changelog by @will-molloy in https://github.com/will-molloy/react-template/pull/279
+
+
+**Full Changelog**: https://github.com/will-molloy/react-template/compare/v2.1.12...v2.1.13
+
 ## 2.1.12 (2026-11-27)
 
 ## What's Changed
