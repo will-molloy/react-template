@@ -53,7 +53,7 @@ jobs:
       # Workflows on PRs opened by GITHUB_TOKEN wait for approval, so approve them to run checks.
       - name: Release
         id: release
-        uses: googleapis/release-please-action@v5.0.0
+        uses: googleapis/release-please-action@v5.0.4
 
   deploy:
     needs: release
